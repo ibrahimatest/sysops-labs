@@ -2,3 +2,4 @@ all:
 hosts: 
 web-srv-01: 
 ansible_host: 192.0.2.10 
+db-srv-01: 192.0.2.20 
